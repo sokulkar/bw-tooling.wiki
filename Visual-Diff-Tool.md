@@ -1,5 +1,5 @@
-                                                   Visual Diff
-                                     For TIBCO Business Studio for Business Works
+<h1>Visual Diff</h1>
+<h2>For TIBCO Business Studio for Business Works.</h2>
 
 Visual Process Diff tool provides an ability to view the changes made to the process file visually between different revisions.
 
@@ -17,24 +17,23 @@ Table of Contents
 * Comparing a process from a previous revision from SVN Repository
 * Comparing a process from a previous revision from Git Repository
 
-<pre>
-Prerequisite 
-               BW 6.6.1 GA or later.
 
-Intended Audience
-		BW Developer, Plug-in Developer.
+<h4>Prerequisite</h4><br/>
+               BW 6.6.1 GA or later.<br/><br/>
 
-</pre>
+<h4>Intended Audience</h4><br/>
+		BW Developer, Plug-in Developer.<br/><br/>
 
 
-<pre>
+
+
 Enable visual diff
 In order to use visual diff, enable the tool from the preference.
 
 1. Go to Windows > Preferences > BusinessWorks > Team Development.
 2. Select the “Enable visual diff” check box and click “Apply”.
 
-</pre>
+
 ![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/preference.png)
 
 The above preference changes the way process files are compared, however comparison of other artifacts like XML, WSDL, XSD .etc  will work as before 6.6.1 
