@@ -50,13 +50,40 @@ After comparing different versions of a process, diff viewer is displayed with d
 
 Navigation :
 
-![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/activity_change_navigation.PNG)
+
+<table>
+<tr>
+    <td colspan="2">Activity Navigation Control</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/activity_next.png"/></td>
+    <td>Navigate to the next difference.<br/>It navigates to the next Activity which has changed.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/activity_prev.png"/></td>
+    <td>Navigate to the next difference.<br/>It navigates to the next Activity which has changed.</td>
+  </tr>  
+</table>
+
 
 While navigating, current activity change is marked by selection indicators and property view for respective activities shown on each side as applicable.
 
 ![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/activity_decoration.png)
 
-![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/property_change_navigation.PNG)
+<table>
+<tr>
+    <td colspan="2">Navigating Property Changes</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/property_next.png"/></td>
+    <td>Navigate to the next property change.<br/>It navigates to the next property within the current object which has changed.
+</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/property_prev.png"/></td>
+    <td>Navigate to the previous property change.<br/>It navigates to the previous property within the current object which has changed.</td>
+  </tr>  
+</table>
 
 1.  All modified properties and their corresponding tabs are shown in blue color to indicate the change.
 2.  While navigating through the properties, current property is highlighted in Yellow.
@@ -65,7 +92,25 @@ While navigating, current activity change is marked by selection indicators and 
 
 As you can see in the screenshot, only “General” and “Input” tabs are decorated as only the properties displayed on these tabs have changed.
 
-![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/Annotation.png)
+
+<table>
+<tr>
+    <td colspan="2">Change Indicators</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/activity_added.png"/></td>
+    <td>Green “+” indicates a newly added activity.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/activity_deleted.png"/></td>
+    <td>Red “-” indicates deletion of an activity.</td>
+  </tr>  
+  <tr>
+    <td><img src="https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/activity_changed.png"/></td>
+    <td>Gray “*” indicates changes in one or more properties of that activity.</td>
+  </tr>  
+</table>
+
 
 
 Diff viewer scope in 6.6.1 GA 
