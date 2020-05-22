@@ -35,4 +35,96 @@ In order to use visual diff, enable the tool from the preference.
 2. Select the “Enable visual diff” check box and click “Apply”.
 
 </pre>
+![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/preference.png)
 
+The above preference changes the way process files are compared, however comparison of other artifacts like XML, WSDL, XSD .etc  will work as before 6.6.1 
+
+![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/xml_xsd_diff.png)
+
+
+
+Overview of Diff Viewer
+After comparing different versions of a process, diff viewer is displayed with decorations to indicate the activities changed and navigation controls to navigate through the modified activities and their modified properties.
+
+![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/diff_viewer_overview.png)
+
+Navigation :
+
+![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/activity_change_navigation.PNG)
+
+While navigating, current activity change is marked by selection indicators and property view for respective activities shown on each side as applicable.
+
+![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/activity_decoration.png)
+
+![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/property_change_navigation.PNG)
+
+1.  All modified properties and their corresponding tabs are shown in blue color to indicate the change.
+2.  While navigating through the properties, current property is highlighted in Yellow.
+
+![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/property_view.png)
+
+As you can see in the screenshot, only “General” and “Input” tabs are decorated as only the properties displayed on these tabs have changed.
+
+![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/Annotation.png)
+
+
+Diff viewer scope in 6.6.1 GA 
+You can use the Visual diff tool for comparing :
+
+1.	General and Basic Palettes
+2.	Groups
+3.	Fault handlers (Catch , CatchAll)
+4.	Process / Scope variables (primitive types only)
+5.	All process properties.
+
+
+Modes of usage
+There are three ways to see a process diff :
+
+1.	Compare with Local History.
+2.	Compare with another revision from an SVN Repository.
+3.	Compare with another revision from Git Repository.
+
+
+Local History
+Prerequisite : The user has modified the selected process and saved the file at least once before attempting to compare. This ensures that there is some local history available in the workspace.
+
+1.	Right-click a process and select Compare > Local History.
+	![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/local_history.png)
+2.	This opens a History view
+3.	Select revisions to be compared
+4.	Right-click and select Compare with Each Other.
+	![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/local_history_compare_with_each_other.png)
+5.	The TIBCO Business Studio for BusinessWorks(TM) opens a new BW Compare perspective and displays the process diff visually. Changes are not permitted to the process in this perspective. You can go back to the "Design" perspective to modify the process.
+![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/diff_viewer.png)
+
+
+Comparing a process from a previous revision from SVN Repository
+
+Prerequisite : Project is imported from SVN repository and there are previous revisions of this file available to compare with.
+
+1.	Right-click on a Process.
+2.	Go to Team > Show History
+	 ![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/svn_history_view.png)
+3.	A History view is displayed.
+4.	Select revisions you want to compare.
+5.	Right-click > Compare...
+        ![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/svn_history_view.png)
+6.	Click OK
+        ![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/svn_compare_with_revision.png)
+7.	The TIBCO Business Studio for BusinessWorks(TM) displays the process compare editor and the respective property views.
+
+
+
+
+Comparing a process from a previous revision from Git Repository
+
+Prerequisite : Project is imported from Git repository and there are previous revisions of this file available to compare with.
+
+1.	Right click on a Process.
+2.	Go to Team > Show in History
+3.	This opens a History view.
+4.	Select revisions to be compared.
+5.	Right Click and select Compare with Each Other.
+        ![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/git_history_view.png)
+6.	The TIBCO Business Studio for BusinessWorks(TM) displays the process compare editor and the respective property views.
