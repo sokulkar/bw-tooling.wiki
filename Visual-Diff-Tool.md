@@ -34,7 +34,7 @@ In order to use visual diff, enable the tool from the preference.
 2. Select the “Enable visual diff” check box and click “Apply”.
 
 
-![](https://github.com/sokulkar/bw-tooling/blob/master/diff-viewer/images/preference.png)
+![](../../../blob/master/diff-viewer/images/preference.png)
 
 The above preference changes the way process files are compared, however comparison of other artifacts like XML, WSDL, XSD .etc  will work as before 6.6.1 
 
